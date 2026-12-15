@@ -1,4 +1,4 @@
-[![Build Status](https://travis-ci.org/karupanerura/DBD-BlackHole.svg?branch=master)](https://travis-ci.org/karupanerura/DBD-BlackHole) [![Coverage Status](http://codecov.io/github/karupanerura/DBD-BlackHole/coverage.svg?branch=master)](https://codecov.io/github/karupanerura/DBD-BlackHole?branch=master) [![MetaCPAN Release](https://badge.fury.io/pl/DBD-BlackHole.svg)](https://metacpan.org/release/DBD-BlackHole)
+[![Actions Status](https://github.com/karupanerura/DBD-BlackHole/actions/workflows/test.yml/badge.svg)](https://github.com/karupanerura/DBD-BlackHole/actions) [![Coverage Status](http://codecov.io/github/karupanerura/DBD-BlackHole/coverage.svg?branch=master)](https://codecov.io/github/karupanerura/DBD-BlackHole?branch=master) [![MetaCPAN Release](https://badge.fury.io/pl/DBD-BlackHole.svg)](https://metacpan.org/release/DBD-BlackHole)
 # NAME
 
 DBD::BlackHole - NULL database driver for DBI
